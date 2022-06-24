@@ -1,0 +1,23 @@
+ejemplo en html de como usar recaptcha
+
+<pre>
+<script src="../recaptchaV2/recaptchaV2.js"></script>
+</pre>
+
+    <div id="recaptcha"></div>
+
+<pre>
+<script type="text/javascript">
+    let div = document.getElementById('recaptcha');
+    let recapchav2 = new RecaptchaV2(div, 'keyPublic');
+
+    //evento
+    window.onload = function (e) {
+        console.log('cargo');
+
+        recapchav3.validarRV2S(function (valid) {
+            console.log('valid :)', valid);
+        })
+    };
+</script>
+</pre>
